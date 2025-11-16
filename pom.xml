@@ -41,7 +41,16 @@
 
         </plugins>
     </build>
-
+    
+    <distributionManagement>
+        <repository>
+            <id>libs-release-local</id>
+            <name>libs-release-local</name>
+            <url>https://trialmej5yw.jfrog.io/artifactory/libs-release-local</url>
+        </repository>
+    </distributionManagement>
+    
+    
     <dependencies>
 
         <!-- 1) Driver JDBC para MySQL / MariaDB -->
